@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "ET BURGER",
+    "name": "BURGER MENÜ",
     "price": 260,
     "type": "food",
     "category": "ana",
@@ -21,7 +21,7 @@
   },
   {
     "id": 3,
-    "name": "KÖFTELİ WRAP",
+    "name": "SUCUK EKMEK",
     "price": 190,
     "type": "food",
     "category": "ana",
