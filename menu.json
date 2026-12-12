@@ -131,22 +131,12 @@
   },
   {
     "id": 14,
-    "name": "KUTU COLA",
+    "name": "KUTU İÇECEKLER",
     "price": 60,
     "type": "drink",
     "category": "icecek",
     "featured": false,
     "desc": "330 ml",
-    "image": ""
-  },
-  {
-    "id": 15,
-    "name": "KUTU FANTA",
-    "price": 20,
-    "type": "drink",
-    "category": "icecek",
-    "featured": false,
-    "desc": "Soğuk",
     "image": ""
   },
   {
@@ -157,16 +147,6 @@
     "category": "icecek",
     "featured": false,
     "desc": "Sade maden suyu",
-    "image": ""
-  },
-  {
-    "id": 17,
-    "name": "ÇAY",
-    "price": 20,
-    "type": "drink",
-    "category": "icecek",
-    "featured": false,
-    "desc": "Taze demleme",
     "image": ""
   },
   {
@@ -188,5 +168,15 @@
     "featured": false,
     "desc": "0.5 lt",
     "image": ""
+  },
+  {
+    "id": 20,
+    "name": "YARIM EKMEK KAŞARLI TOST",
+    "price": 120,
+    "type": "food",
+    "category": "tost",
+    "desc": "Tost & Atıştırmalık •",
+    "image": "",
+    "featured": false
   }
 ]
